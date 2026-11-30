@@ -9,7 +9,7 @@
     "threads": "{{SOCIAL_THREADS}}"
   },
   "booking_email": "booking@milabouzid.com",
-  "repertoire_pdf": "/uploads/Mila Bouzid, Repertoire.xlsx",
+  "repertoire_pdf": "",
   "presskit_pdf": "",
   "bandsintown_url": "https://www.bandsintown.com/a/15657837"
 }
